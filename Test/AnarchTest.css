@@ -1,0 +1,209 @@
+input::placeholder {
+                text-align: center;
+                color:rgba(44, 121, 82, 0.3);
+            }
+
+            input {
+                background-color: rgb(0, 0, 0);
+                color: #00FF66;
+                text-align: center;
+                border-width: 2px;
+                border: solid;
+                align-self: center;
+                height: 40px;
+                width: 376px;
+                border-top-left-radius: 6px;
+                border-top-right-radius: 6px;
+                text-align: center;
+                font-size: 20px;
+                border: 2px solid rgb(255, 255, 255);
+                font-family: 'Bebas Neue';
+            }
+
+            .InputButton {
+                background-color: rgb(0, 0, 0);
+                text-align: center;
+                border-width: 2px;
+                border: solid;
+                align-self: center;
+                height: 40px;
+                width: 376px;
+                border-radius: 50px;
+                text-align: center;
+                font-size: 20px;
+                border: 2px solid rgb(255, 255, 255);
+                color: rgb(44, 121, 82);
+                font-family: 'Bebas Neue';
+            }
+
+            input:hover {
+                animation: TypeHover 0.5s forwards;
+            }
+
+            @keyframes TypeHover{
+                from {
+                    box-shadow: none;
+                }
+                to { 
+                    box-shadow:
+                    0 0 10px #39FF14,
+                    0 0 20px #39FF14,
+                    0 0 40px #39FF14;
+                }
+            }
+
+            #reset:hover {
+                animation: ResetRed 0.5s forwards;
+            }
+
+            @keyframes ResetRed {
+                from{
+                    background-color: black;
+                    box-shadow: none;
+                }
+                to{
+                    background-color: #A40000;
+                    box-shadow: 0 0 12px red, 0 0 24px rgba(255, 0, 0, 0.6);
+                }
+            }
+
+            @keyframes LogInBlue {
+                from{
+                    background-color: black;
+                    box-shadow: none;
+                }
+                to{
+                    background-color: #0047AB;
+                    box-shadow: 0 0 12px blue, 0 0 24px rgba(0, 0, 255, 0.6);
+                }
+
+            }
+
+            body {
+                align-self: center;
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #0A0A0A;
+                background:
+                    radial-gradient(ellipse at top, rgba(0, 0, 255, 0.3), transparent 55%),
+
+                    radial-gradient(ellipse at bottom, rgba(255, 0, 0, 0.3), transparent 60%),
+                    
+                    linear-gradient(#0A0A0A, #0A0A0A);
+
+                color: white;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                background-position: center;
+            }
+
+            button {
+                height: 40px;
+                width: 376px;
+                border-radius: 50px;
+                text-align: center;
+                font-size: 20px;
+                border: 2px solid black;
+            }
+
+            @font-face {
+                font-family: "KC";
+                src: url(Kenyan\ Coffee\ Rg.otf);
+            }
+
+            #title {
+                font-family: "KC";
+                text-align: center;
+                font-size: 100px;
+                color: #121212;
+                text-shadow:
+                    0 0 10px #39FF14,
+                    0 0 20px #39FF14,
+                    0 0 40px #39FF14;
+            }
+
+            #header {
+                font-family: "KC";
+                text-align: center;
+                font-size: 30px;
+                color: wheat;
+                position: relative;
+                top: -30px;
+                text-shadow:
+                    0 0 10px red,
+                    0 0 20px blue,
+                    0 0 40px green;
+            }
+
+            #form {
+                margin: auto;
+                text-align: center;
+                float: center;
+            }
+
+            #main {
+                border-radius: 20px;
+                width: 477px;
+                height: 588px;
+                border: none;
+                background-color: #121212;
+            }
+
+            #submit:hover {
+                animation: LogInBlue 1s forwards;
+            }
+
+            @keyframes ResetFadeOut {
+                from {
+                    background-color: #A40000;
+                    box-shadow: 0 0 12px red, 0 0 24px rgba(255, 0, 0, 0.6);
+                }
+
+                to {
+                    background-color: black;
+                    box-shadow: none;
+                }
+            }
+
+            @keyframes SubmitFadeOut{
+                from {
+                    background-color: #0047AB;
+                    box-shadow: 0 0 12px blue, 0 0 24px rgba(0, 0, 255, 0.6);
+                }
+
+                to {
+                    background-color: black;
+                    box-shadow: none;
+                }
+            }
+
+            #reset {
+                animation: ResetFadeOut 0.5s forwards;
+            }
+
+            #submit {
+                animation: SubmitFadeOut 0.5s forwards;
+            }
+
+            @keyframes TypeFadeOut {
+                from {
+                    box-shadow:
+                    0 0 10px #39FF14,
+                    0 0 20px #39FF14,
+                    0 0 40px #39FF14;
+                }
+                to {
+                    box-shadow: none;
+                }
+            }
+
+            .type {
+                animation: TypeFadeOut 0.5s forwards;
+            }
+
+            #InputButton:hover {
+                cursor: pointer;
+            }
